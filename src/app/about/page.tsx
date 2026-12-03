@@ -27,9 +27,9 @@ export default function About() {
                     </ul>
                 </div>
                 <div className="m-2 italic">
-                    <p>PS: The rainbow is all CSS 🙊 </p>
                     <p>
-                        PPS: Contrary to popular belief I made the backdrop svgs on the home page and wrote the copy
+                        PS: Contrary to popular belief I made the backdrop and dragon svgs on the home page and wrote
+                        the copy
                         without the help of a certain AI ☺️
                     </p>
                 </div>
