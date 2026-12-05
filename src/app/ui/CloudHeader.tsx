@@ -24,20 +24,20 @@ export const CloudHeader = () => {
         () => {
             timeline.to(cloudLeftRef.current, {
                 x: -28 * 4,
-                y: 4,
+                y: 34,
                 rotate: -12,
-                opacity: 95,
-                duration: 0.7,
+                opacity: 1,
+                duration: 1,
                 ease: 'power1.inOut',
             });
             timeline.to(
                 cloudRightRef.current,
                 {
                     x: 28 * 4,
-                    y: 4,
+                    y: 34,
                     rotate: 12,
-                    opacity: 95,
-                    duration: 0.7,
+                    opacity: 1,
+                    duration: 1,
                     drawSVG: 0,
                     ease: 'power1.inOut',
                 },
@@ -55,7 +55,7 @@ export const CloudHeader = () => {
                     stagger: 0.05,
                     ease: 'power2.inOut',
                 },
-                '-=10%',
+                '-=15%',
             );
         },
         { scope: rainbowRef },
@@ -63,7 +63,7 @@ export const CloudHeader = () => {
     return (
         <div className="flex place-content-center pt-4 overflow-x-hidden max-w-screen">
             <div
-                className="inline-flex gap-2 items-center justify-center mt-24"
+                className="inline-flex gap-2 items-center justify-center mt-18"
                 onMouseEnter={() => {
                     timeline.play();
                 }}
@@ -74,17 +74,12 @@ export const CloudHeader = () => {
                     width={200}
                     height={200}
                     alt="fluffy cloud"
-                    className="-z-10 lg:z-0 absolute opacity-75 lg:mr-60 mr-20 -rotate-6 mt-2.5"
+                    className="-z-10 lg:z-0 absolute opacity-75 lg:mr-60 mr-20 -rotate-6 mt-10"
                 />
-                <Rainbow
-                    width={500}
-                    height={500}
-                    ref={rainbowRef}
-                    className="absolute opacity-80 -z-20 -mt-22"
-                ></Rainbow>
+                <Rainbow width={500} height={500} ref={rainbowRef} className="absolute opacity-80 -z-20 " />
 
                 <Link href="/">
-                    <h1 className={`${alegreya.className} text-4xl py-4 text-center text-purpleDark z-10 mt-2.5`}>
+                    <h1 className={`${alegreya.className} text-4xl text-center text-purpleDark z-10 mt-4`}>
                         Dragon Sanctuary
                     </h1>
                 </Link>
@@ -94,7 +89,7 @@ export const CloudHeader = () => {
                     width={225}
                     height={50}
                     alt="fluffy cloud"
-                    className="-z-10 lg:z-0 absolute opacity-75 lg:ml-60 ml-16 rotate-6"
+                    className="-z-10 lg:z-0 absolute opacity-75 lg:ml-60 ml-16 rotate-6 mt-10"
                 />
             </div>
         </div>
