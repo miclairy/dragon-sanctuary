@@ -34,9 +34,9 @@ export const Navigation = () => {
         <nav className="pt-8 pb-4 flex  items-center place-content-center">
             {NavLinks.map(({ key, href, title }) => (
                 <div key={key}>
-                    <div className="absolute -my-6">
-                        {pathName === href && <Image src="sun.svg" width={60} height={60} alt="sun" />}
-                    </div>
+                    {pathName === href && (
+                        <Image className="absolute -my-6" src="sun.svg" width={60} height={60} alt="sun" />
+                    )}
                     <Link
                         key={key}
                         href={href}
