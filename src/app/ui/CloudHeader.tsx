@@ -72,7 +72,7 @@ export const CloudHeader = () => {
                     width={200}
                     height="auto"
                     alt="fluffy cloud"
-                    className="-z-10 lg:z-0 absolute opacity-75 lg:mr-60 mr-20 -rotate-6 mt-10"
+                    className="-z-10 lg:z-0 absolute opacity-75 lg:mr-60 mr-20 -rotate-6"
                 />
                 <Rainbow
                     alt="beautiful rainbow stretching between two clouds"
@@ -91,7 +91,7 @@ export const CloudHeader = () => {
                     width={200}
                     height="auto"
                     alt="fluffy cloud"
-                    className="-z-10 lg:z-0 absolute opacity-75 lg:ml-60 ml-16 rotate-6 mt-10 overflow-hidden"
+                    className="-z-10 lg:z-0 absolute opacity-75 lg:ml-60 ml-16 rotate-6"
                 />
             </div>
         </div>
