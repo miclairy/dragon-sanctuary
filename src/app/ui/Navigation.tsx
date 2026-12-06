@@ -3,7 +3,7 @@
 import Link, { LinkProps } from 'next/link';
 import clsx from 'clsx';
 import { usePathname } from 'next/navigation';
-import { Rainbow } from '@/app/ui/Rainbow';
+import Image from 'next/image';
 
 interface NavLink extends LinkProps {
     key: string;
@@ -34,13 +34,15 @@ export const Navigation = () => {
         <nav className="pt-8 pb-4 flex  items-center place-content-center">
             {NavLinks.map(({ key, href, title }) => (
                 <div key={key}>
-                    <div className="absolute ml-4 lg:-mt-9 -mt-7 ">{pathName === href && <Rainbow />}</div>
+                    {pathName === href && (
+                        <Image className="absolute -my-6" src="sun.svg" width={60} height={60} alt="sun" />
+                    )}
                     <Link
                         key={key}
                         href={href}
                         style={{ backgroundImage: `url(/cloud.svg)` }}
                         className={clsx(
-                            'p-5 lg:p-8 bg-no-repeat bg-contain bg-center rounded-t-lg text-xl text-pinkDark hover:text-purple  opacity-75',
+                            'p-5 lg:p-8 bg-no-repeat bg-contain bg-center rounded-t-lg text-xl text-pinkDark hover:text-purple  opacity-95',
                         )}
                     >
                         {title}

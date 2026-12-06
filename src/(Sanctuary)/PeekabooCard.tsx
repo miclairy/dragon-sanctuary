@@ -24,7 +24,7 @@ export const PeekabooCard: FC<CardProps> = ({ index, slug, imageKey, name, terra
             <Link href={`/dragon/${index}/${slug}`} className="p-1 ">
                 {terrain && (
                     <Image
-                        src={`${terrainImgCover[terrain]}.svg`}
+                        src={`/${terrainImgCover[terrain]}.svg`}
                         width={width}
                         height={height}
                         alt={`cartoon ${terrainImgCover[terrain]} partially hiding the dragon`}
