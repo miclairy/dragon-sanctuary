@@ -69,10 +69,8 @@ export const CloudHeader = () => {
             >
                 <Cloud
                     ref={cloudLeftRef}
-                    width={200}
-                    height="auto"
                     alt="fluffy cloud"
-                    className="-z-10 lg:z-0 absolute opacity-75 lg:mr-60 mr-20 -rotate-6"
+                    className="-z-10 lg:z-0 absolute opacity-75 w-50 lg:mr-60 mr-20 -rotate-6"
                 />
                 <Rainbow
                     alt="beautiful rainbow stretching between two clouds"
@@ -88,10 +86,8 @@ export const CloudHeader = () => {
 
                 <Cloud
                     ref={cloudRightRef}
-                    width={200}
-                    height="auto"
                     alt="fluffy cloud"
-                    className="-z-10 lg:z-0 absolute opacity-75 lg:ml-60 ml-16 rotate-6"
+                    className="-z-10 lg:z-0 w-50 absolute opacity-75 lg:ml-60 ml-16 rotate-6"
                 />
             </div>
         </div>
