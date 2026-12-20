@@ -15,9 +15,9 @@ export default function RootLayout({
     return (
         <html lang="en">
             <body
-                className={`${joseFinSans.className} h-dvh flex flex-col antialiased bg-linear-to-r from-blueLight to-pinkLight`}
+                className={`${joseFinSans.className} min-h-dvh flex flex-col antialiased bg-linear-to-r from-blueLight to-pinkLight`}
             >
-                <main>{children}</main>
+                {children}
             </body>
         </html>
     );
