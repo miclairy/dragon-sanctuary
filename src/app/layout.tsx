@@ -1,8 +1,6 @@
 import type { Metadata } from 'next';
 import '@/app/ui/globals.css';
 import { joseFinSans } from '@/app/ui/fonts';
-import { Navigation } from '@/app/ui/Navigation';
-import { RainbowTitle } from '@/app/ui/RainbowTitle';
 
 export const metadata: Metadata = {
     title: 'Dragon Sanctuary',
@@ -19,14 +17,6 @@ export default function RootLayout({
             <body
                 className={`${joseFinSans.className} h-dvh flex flex-col antialiased bg-linear-to-r from-blueLight to-pinkLight`}
             >
-                <header>
-                    <div className="h-dvh flex-col place-content-center">
-                        <RainbowTitle />
-                        <div className="mt-5">
-                            <Navigation />
-                        </div>
-                    </div>
-                </header>
                 <main>{children}</main>
             </body>
         </html>

@@ -1,10 +1,10 @@
-import { getCachedDragons, getDragonCount } from '@/app/gallery/actions/getCached';
+import { getCachedDragons, getDragonCount } from '@/app/(main)/gallery/actions/getCached';
 import { Suspense } from 'react';
-import { CardSkeleton } from '@/app/gallery/ui/CardSkeleton';
+import { CardSkeleton } from '@/app/(main)/gallery/ui/CardSkeleton';
 import { LIMIT } from '@/app/constants';
 import { notFound } from 'next/navigation';
 import { DragonList } from '@/app/ui/DragonList';
-import { PhotoCard } from '@/app/gallery/ui/PhotoCard';
+import { PhotoCard } from '@/app/(main)/gallery/ui/PhotoCard';
 
 const Gallery = async ({ params }: { params: { page: string } }) => {
     const count = await getDragonCount();

@@ -1,9 +1,9 @@
-import { CreationSteps, stepOrder } from '@/app/create/creationSteps';
+import { CreationSteps, stepOrder } from '@/app/(main)/create/creationSteps';
 import { useFormContext } from 'react-hook-form';
 import { KeyboardEvent, useEffect, useRef, useState } from 'react';
 import clsx from 'clsx';
 import { alegreya } from '@/app/ui/fonts';
-import { CreateDragonForm } from '@/app/create/ui/CreateDragonForm';
+import { CreateDragonForm } from '@/app/(main)/create/ui/CreateDragonForm';
 
 interface Props {
     creationSteps: CreationSteps;

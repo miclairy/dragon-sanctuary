@@ -1,8 +1,8 @@
 'use client';
 
-import { CreateDragonForm } from '@/app/create/ui/CreateDragonForm';
+import { CreateDragonForm } from '@/app/(main)/create/ui/CreateDragonForm';
 import { useLayoutEffect, useState, useRef } from 'react';
-import { GeneratedResult } from '@/app/create/ui/GeneratedResult';
+import { GeneratedResult } from '@/app/(main)/create/ui/GeneratedResult';
 
 export default function Create() {
     const [svg, setSvg] = useState<string>();

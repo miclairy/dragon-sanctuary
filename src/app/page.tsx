@@ -1,20 +1,15 @@
-import { TerrainDragons } from '@/(Sanctuary)/TerrainDragons';
-import { TERRAIN } from '@/app/create/creationSteps';
+import { Navigation } from './ui/Navigation';
+import { RainbowTitle } from './ui/RainbowTitle';
 
 export default function Home() {
     return (
-        <div className="mt-8">
-            {Object.values(TERRAIN).map((terrain) => {
-                return (
-                    <div
-                        key={terrain}
-                        style={{ backgroundImage: `url(/backdrops/${terrain}.svg)` }}
-                        className="lg:bg-contain bg-center bg-cover  bg-repeat-x min-h-125"
-                    >
-                        <TerrainDragons filter={terrain} />
-                    </div>
-                );
-            })}
-        </div>
+        <header>
+            <div className="h-dvh flex-col place-content-center">
+                <RainbowTitle />
+                <div className="mt-5">
+                    <Navigation />
+                </div>
+            </div>
+        </header>
     );
 }

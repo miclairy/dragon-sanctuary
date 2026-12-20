@@ -1,6 +1,6 @@
 import { Prisma } from '@/generated/prisma/client';
-import { saveDragon } from '@/app/create/actions/saveDragon';
-import { composeDragon } from '@/app/create/actions/composeDragon';
+import { saveDragon } from '@/app/(main)/create/actions/saveDragon';
+import { composeDragon } from '@/app/(main)/create/actions/composeDragon';
 
 export const setDragon = async (setImage: (v: string) => void, data: Prisma.DragonCreateInput) => {
     try {

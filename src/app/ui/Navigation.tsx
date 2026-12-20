@@ -14,7 +14,12 @@ const NavLinks: NavLink[] = [
     {
         key: 'create',
         href: '/create',
-        title: 'Create',
+        title: 'Discover',
+    },
+    {
+        key: 'sanctuary',
+        href: '/sanctuary',
+        title: 'Sanctuary',
     },
     {
         key: 'about',
@@ -42,7 +47,7 @@ export const Navigation = () => {
                         href={href}
                         style={{ backgroundImage: `url(/cloud.svg)` }}
                         className={clsx(
-                            'p-5 lg:p-12 bg-no-repeat bg-contain bg-center rounded-t-lg text-xl lg:text-2xl text-pinkDark hover:text-purple  opacity-95',
+                            'p-5 lg:p-12 bg-no-repeat bg-contain bg-center rounded-t-lg text-xl lg:text-2xl text-pinkDark hover:text-purple opacity-95',
                         )}
                     >
                         {title}

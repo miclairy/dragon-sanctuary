@@ -1,6 +1,6 @@
 import { Prisma } from '@/generated/prisma/client';
-import { CreateDragonForm } from '@/app/create/ui/CreateDragonForm';
-import { Question } from '@/app/create/ui/Question';
+import { CreateDragonForm } from '@/app/(main)/create/ui/CreateDragonForm';
+import { Question } from '@/app/(main)/create/ui/Question';
 import { getColourOptions } from '@/utils/colours';
 import DragonCreateInput = Prisma.DragonCreateInput;
 

@@ -1,8 +1,8 @@
-import { CreationSteps, stepOrder } from '@/app/create/creationSteps';
+import { CreationSteps, stepOrder } from '@/app/(main)/create/creationSteps';
 import { useFormContext } from 'react-hook-form';
 import { Dispatch, SetStateAction, useEffect, useRef, useState } from 'react';
-import { Question } from '@/app/create/ui/Question';
-import { formSchema } from '@/app/create/validation';
+import { Question } from '@/app/(main)/create/ui/Question';
+import { formSchema } from '@/app/(main)/create/validation';
 import { $ZodIssue } from 'zod/v4/core';
 
 interface Props {

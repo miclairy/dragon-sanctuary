@@ -2,11 +2,11 @@ import { FormProvider, useForm } from 'react-hook-form';
 import { Prisma } from '@/generated/prisma/client';
 import { Dispatch, SetStateAction, useState } from 'react';
 import { ErrorBox } from '@/app/ui/ErrorBox';
-import { Step } from '@/app/create/ui/Step';
-import { Breath, getCreationSteps, stepOrder } from '@/app/create/creationSteps';
-import { validateDragon } from '@/app/create/validation';
-import { Loading } from '@/app/create/ui/Loading';
-import { setDragon } from '@/app/create/ui/setDragon';
+import { Step } from '@/app/(main)/create/ui/Step';
+import { Breath, getCreationSteps, stepOrder } from '@/app/(main)/create/creationSteps';
+import { validateDragon } from '@/app/(main)/create/validation';
+import { Loading } from '@/app/(main)/create/ui/Loading';
+import { setDragon } from '@/app/(main)/create/ui/setDragon';
 import DragonCreateInput = Prisma.DragonCreateInput;
 
 export interface CreateDragonForm extends DragonCreateInput {

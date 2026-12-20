@@ -1,8 +1,8 @@
 'use server';
 import prisma from '@/lib/db';
-import logger from '../../../../pino/logger';
+import logger from '../../../../../pino/logger';
 import { LIMIT } from '@/app/constants';
-import { Terrain } from '@/app/create/creationSteps';
+import { Terrain } from '@/app/(main)/create/creationSteps';
 
 export const getCachedDragons = async (terrain?: Terrain | null, skip = 0) => {
     try {

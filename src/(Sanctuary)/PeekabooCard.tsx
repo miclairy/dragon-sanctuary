@@ -2,7 +2,7 @@
 import { s3BucketUrl } from '@/app/constants';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Terrain } from '@/app/create/creationSteps';
+import { Terrain } from '@/app/(main)/create/creationSteps';
 import { CardProps } from '@/app/ui/DragonList';
 import { FC, useState } from 'react';
 

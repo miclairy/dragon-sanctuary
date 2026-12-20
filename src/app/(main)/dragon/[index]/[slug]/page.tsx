@@ -1,10 +1,10 @@
 import { s3BucketUrl } from '@/app/constants';
 import { notFound } from 'next/navigation';
-import { getDragon } from '@/app/dragon/actions/getDragon';
+import { getDragon } from '@/app/(main)/dragon/actions/getDragon';
 import { alegreya } from '@/app/ui/fonts';
-import { Breeds, LEGS } from '@/app/create/creationSteps';
+import { Breeds, LEGS } from '@/app/(main)/create/creationSteps';
 import { ImageWithFallback } from '@/app/ui/ImageWithFallback';
-import { StatsTable } from '@/app/dragon/ui/StatsTable';
+import { StatsTable } from '@/app/(main)/dragon/ui/StatsTable';
 import { capitalize, dragonBio } from '@/utils/textUtils';
 
 export default async function DragonDetail({ params }: { params: Promise<{ index: string }> }) {

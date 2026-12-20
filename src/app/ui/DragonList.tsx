@@ -1,10 +1,10 @@
 'use client';
-import { DisplayDragon } from '@/app/gallery/model';
-import { getCachedDragons } from '@/app/gallery/actions/getCached';
+import { DisplayDragon } from '@/app/(main)/gallery/model';
+import { getCachedDragons } from '@/app/(main)/gallery/actions/getCached';
 import { FC, useCallback, useEffect, useState } from 'react';
 import { useInView } from 'react-intersection-observer';
 import { LIMIT } from '@/app/constants';
-import { Terrain } from '@/app/create/creationSteps';
+import { Terrain } from '@/app/(main)/create/creationSteps';
 
 interface Props {
     initialDragons: DisplayDragon[];
@@ -23,8 +23,9 @@ export const DragonList = ({ initialDragons, count, initialSkip, terrain, Card }
     const [dragons, setDragons] = useState(initialDragons);
     const [skip, setSkip] = useState(initialSkip);
 
-    const { ref, inView } = useInView();
-
+    const { ref, inView } = useInView({
+        triggerOnce: true,
+    });
     const loadNext = useCallback(async () => {
         const newSet = await getCachedDragons(terrain, skip);
         if (newSet.length) {
@@ -40,7 +41,7 @@ export const DragonList = ({ initialDragons, count, initialSkip, terrain, Card }
     }, [loadNext, inView]);
 
     return (
-        <div className="lg:mx-20 p-2 rounded-lg  ">
+        <div className="lg:mx-20 p-2 rounded-lg">
             <div className="flex flex-wrap justify-center gap-4 pt-4">
                 {dragons.map((dragon) => (
                     <Card key={dragon.id} {...dragon} terrain={terrain} />

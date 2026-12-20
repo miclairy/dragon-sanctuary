@@ -1,7 +1,7 @@
 import { z, ZodIssue, ZodSchema } from 'zod';
-import { BREATH, TERRAIN } from '@/app/create/creationSteps';
+import { BREATH, TERRAIN } from '@/app/(main)/create/creationSteps';
 import { Prisma } from '@/generated/prisma/client';
-import { CreateDragonForm } from '@/app/create/ui/CreateDragonForm';
+import { CreateDragonForm } from '@/app/(main)/create/ui/CreateDragonForm';
 import DragonCreateInput = Prisma.DragonCreateInput;
 
 const validation: { [k: string]: ZodSchema } = {

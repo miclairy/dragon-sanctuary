@@ -1,5 +1,5 @@
-import { getCachedDragons, getDragonCount } from '@/app/gallery/actions/getCached';
-import { Terrain } from '@/app/create/creationSteps';
+import { getCachedDragons, getDragonCount } from '@/app/(main)/gallery/actions/getCached';
+import { Terrain } from '@/app/(main)/create/creationSteps';
 import { DragonList } from '@/app/ui/DragonList';
 import { PeekabooCard } from '@/(Sanctuary)/PeekabooCard';
 

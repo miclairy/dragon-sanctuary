@@ -1,5 +1,5 @@
 import { Dragon } from '@/generated/prisma/client';
-import { dragonInput } from '@/app/create/__stubs__/dragonInput';
+import { dragonInput } from '@/app/(main)/create/__stubs__/dragonInput';
 
 export const dragon: Dragon = {
     ...dragonInput,

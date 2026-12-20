@@ -1,5 +1,5 @@
-import { composeDragon } from '@/app/create/actions/composeDragon';
-import { dragonInput } from '@/app/create/__stubs__/dragonInput';
+import { composeDragon } from '@/app/(main)/create/actions/composeDragon';
+import { dragonInput } from '@/app/(main)/create/__stubs__/dragonInput';
 
 describe('Compose Dragon', () => {
     it('stacks one horn layer per horn inside a single svg root', async () => {

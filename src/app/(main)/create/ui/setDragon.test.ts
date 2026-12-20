@@ -1,6 +1,6 @@
-import { setDragon } from '@/app/create/ui/setDragon';
-import { dragonInput, svgResult } from '@/app/create/__stubs__/dragonInput';
-import { saveDragon } from '@/app/create/actions/saveDragon';
+import { setDragon } from '@/app/(main)/create/ui/setDragon';
+import { dragonInput, svgResult } from '@/app/(main)/create/__stubs__/dragonInput';
+import { saveDragon } from '@/app/(main)/create/actions/saveDragon';
 
 vi.mock('../actions/saveDragon');
 

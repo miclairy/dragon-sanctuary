@@ -2,7 +2,7 @@
 import prisma from '@/lib/db';
 import { Prisma } from '@/generated/prisma/client';
 import PrismaClientValidationError = Prisma.PrismaClientValidationError;
-import logger from '../../../../pino/logger';
+import logger from '../../../../../pino/logger';
 
 export const getDragon = async (index: string) => {
     try {

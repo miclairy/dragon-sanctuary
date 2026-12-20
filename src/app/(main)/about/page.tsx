@@ -1,5 +1,6 @@
+'use client';
 import { alegreya } from '@/app/ui/fonts';
-import { Credits } from '../ui/Credits';
+import { Credits } from '../../ui/Credits';
 
 export default function About() {
     return (
