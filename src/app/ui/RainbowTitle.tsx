@@ -24,14 +24,15 @@ export const RainbowTitle = () => {
         () => {
             mm.add(
                 {
-                    isDesktop: `(min-width: 64rem)`,
-                    isMobile: `(max-width: 63rem)`,
+                    isMobile: '(max-width: 47.9375rem)',
+                    isTablet: '(min-width: 48rem) and (max-width: 63.9375rem)',
+                    isDesktop: '(min-width: 64rem)',
                     reduceMotion: '(prefers-reduced-motion: reduce)',
                 },
                 (context) => {
                     // context.conditions has a boolean property for each condition defined above indicating if it's matched or not.
                     if (!context.conditions) return;
-                    const { isDesktop, isMobile } = context.conditions;
+                    const { isDesktop, isMobile, isTablet, reduceMotion } = context.conditions;
                     timeline.to(cloudLeftRef.current, {
                         x: isDesktop ? -200 : -112,
                         y: isDesktop ? 60 : 34,
@@ -66,7 +67,11 @@ export const RainbowTitle = () => {
                         },
                         '-=15%',
                     );
-                    if (isMobile) timeline.play()
+                    if (reduceMotion) {
+                        timeline.progress(1).pause();
+                        return;
+                    }
+                    if (isMobile || isTablet) timeline.play();
                 },
             );
         },
@@ -91,8 +96,8 @@ export const RainbowTitle = () => {
                     className="absolute opacity-80 -z-20 -mt-4 lg:-mt-35 w-200 max-w-dvw h-auto"
                 />
 
-                <Link href="/">
-                    <h1 className={`${alegreya.className} text-4xl lg:text-7xl text-center text-purpleDark z-10`}>
+                <Link href="/scantuary">
+                    <h1 className={`${alegreya.className} text-5xl lg:text-7xl text-center text-purpleDark z-10`}>
                         Dragon Sanctuary
                     </h1>
                 </Link>

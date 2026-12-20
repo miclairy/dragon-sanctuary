@@ -14,7 +14,7 @@ export const StaticHeader = () => {
                   className="
                         -z-10 lg:z-0
                         absolute w-50
-                        lg:mr-60 mr-20
+                        sm:mr-60 mr-30
                         -translate-x-28 translate-y-8.5
                         -rotate-14
                         opacity-100
@@ -28,7 +28,7 @@ export const StaticHeader = () => {
                 />
 
               {/* Title */}
-                <Link href="/sanctuary">
+              <Link href="/">
                     <h1 className={`${alegreya.className} text-4xl text-center text-purpleDark z-10`}>
                         Dragon Sanctuary
                     </h1>
@@ -40,7 +40,7 @@ export const StaticHeader = () => {
                   className="
                         -z-10 lg:z-0
                         w-50 absolute
-                        lg:ml-60 ml-16
+                        sm:ml-60 ml-16
                         translate-x-28 translate-y-8.5
                         rotate-14
                         opacity-100
