@@ -16,7 +16,7 @@ export const StaticHeader = () => {
                         absolute w-50
                         lg:mr-60 mr-20
                         -translate-x-28 translate-y-8.5
-                        rotate-[-24deg]
+                        -rotate-14
                         opacity-100
                     "
                 />
@@ -42,7 +42,7 @@ export const StaticHeader = () => {
                         w-50 absolute
                         lg:ml-60 ml-16
                         translate-x-28 translate-y-8.5
-                        rotate-18
+                        rotate-14
                         opacity-100
                     "
                 />

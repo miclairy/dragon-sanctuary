@@ -11,7 +11,7 @@ export default function MainLayout({
         <div className="min-h-dvh flex flex-col">
             <header>
                 <StaticHeader />
-                <Navigation />
+                <Navigation smallHeader />
             </header>
 
             <main className="flex-1">{children}</main>
