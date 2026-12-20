@@ -53,7 +53,7 @@ export const Navigation = ({ smallHeader = false }: NavigationProps) => {
             {NavLinks.map(({ key, href, title }, index) => (
                 <div key={key} className="my-4">
                     {pathName === href && (
-                        <Image className="absolute -my-6" src="sun.svg" width={60} height={60} alt="sun" />
+                        <Image className="absolute " src="sun.svg" width={60} height={60} alt="sun" />
                     )}
                     <Link
                         href={href}
