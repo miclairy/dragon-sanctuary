@@ -1,14 +1,25 @@
 'use client';
 
 import { CreateDragonForm } from '@/app/create/ui/CreateDragonForm';
-import { useState } from 'react';
+import { useLayoutEffect, useState, useRef } from 'react';
 import { GeneratedResult } from '@/app/create/ui/GeneratedResult';
 
 export default function Create() {
     const [svg, setSvg] = useState<string>();
+    const containerRef = useRef<HTMLDivElement>(null);
+
+    useLayoutEffect(() => {
+        requestAnimationFrame(() =>
+            containerRef.current?.scrollIntoView({
+                behavior: 'smooth',
+                block: 'nearest',
+                inline: 'start',
+            }),
+        );
+    }, []);
 
     return (
-        <div className="lg:mx-20 bg-purpleLight p-2 rounded-lg flex-1">
+        <div className="bg-purpleLight p-2 rounded-xl h-dvh sm:w-dvw lg:max-w-3xl mx-auto flex" ref={containerRef}>
             {!svg ? <CreateDragonForm setImageUrl={setSvg} /> : <GeneratedResult svg={svg} />}
         </div>
     );

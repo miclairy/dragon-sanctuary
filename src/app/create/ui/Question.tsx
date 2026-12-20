@@ -33,7 +33,7 @@ export const Question = ({ creationSteps, stepNumber, error, goToNextStep }: Pro
     }, [attribute, setFocus]);
 
     return (
-        <div>
+        <div className="flex flex-col justify-between">
             <div className="lg:flex lg:m-4 ">
                 <div className={`${alegreya.className} mb-2`}>
                     <h2 className="text-3xl text-purple">Q{stepNumber + 1}:</h2>
@@ -47,7 +47,7 @@ export const Question = ({ creationSteps, stepNumber, error, goToNextStep }: Pro
                 </label>
             </div>
 
-            <div ref={optionsRef} className="flex-col justify-center items-center align-middle my-4 gap-2 min-h-72">
+            <div ref={optionsRef} className="flex-col justify-center items-center align-middle my-4 gap-2 grow">
                 {freeText && attribute && (
                     <input
                         key={freeText.title}

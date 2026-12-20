@@ -17,6 +17,7 @@ export const Step = ({ creationSteps, stepNumber, setStep }: Props) => {
     const attribute = options?.attribute ?? freeText?.title;
     const [error, setError] = useState<$ZodIssue | null>();
     const nextRef = useRef<HTMLButtonElement>(null);
+
     const validate = () => {
         const { success, error } = attribute
             ? formSchema[attribute].safeParse(getValues(attribute))
@@ -33,19 +34,14 @@ export const Step = ({ creationSteps, stepNumber, setStep }: Props) => {
     };
 
     useEffect(() => {
-        nextRef.current?.scrollIntoView({
-            behavior: 'smooth',
-            block: 'nearest',
-            inline: 'start',
-        });
         if (!attribute) {
             nextRef.current?.focus();
         }
     });
 
     return (
-        <div>
-            <div className="p-2">
+        <>
+            <div className="p-2 flex flex-col overflow-y-scroll flex-1">
                 <Question
                     key={stepNumber}
                     creationSteps={creationSteps}
@@ -54,13 +50,13 @@ export const Step = ({ creationSteps, stepNumber, setStep }: Props) => {
                     goToNextStep={goToNextStep}
                 />
                 {error && (
-                    <span role="alert" className="text-rose-800">
+                    <span role="alert" className="text-rose-800 lg:m-4">
                         <i>{error.message}</i>
                     </span>
                 )}
             </div>
 
-            <div className="w-full flex justify-around align-middle my-4 p-2">
+            <div className="w-full flex justify-around align-middle md:my-4 p-2 shrink">
                 {stepNumber > 0 && (
                     <button
                         onClick={(e) => {
@@ -87,6 +83,6 @@ export const Step = ({ creationSteps, stepNumber, setStep }: Props) => {
                     keep exploring --&#62;
                 </button>
             </div>
-        </div>
+        </>
     );
 };

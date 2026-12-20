@@ -49,10 +49,14 @@ export const CreateDragonForm = ({ setImageUrl }: Props) => {
     return (
         <div
             style={{ backgroundImage: `url(/${backgroundImage}.svg)` }}
-            className="bg-contain bg-no-repeat bg-center mt-4 max-w-3xl h-3xl mx-auto rounded-xl border-dashed border-blue border-2 "
+            className="flex m-1 bg-contain bg-no-repeat bg-center rounded-xl border-dashed border-blue border-2 "
         >
             <FormProvider {...formMethods}>
-                <form name="Create Dragon" onSubmit={(e) => void formMethods.handleSubmit(onSubmit)(e)}>
+                <form
+                    name="Create Dragon"
+                    className="flex flex-col"
+                    onSubmit={(e) => void formMethods.handleSubmit(onSubmit)(e)}
+                >
                     {step < stepOrder.length && !loading && (
                         <Step creationSteps={creationSteps} stepNumber={step} setStep={setStep}></Step>
                     )}

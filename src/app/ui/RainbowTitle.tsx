@@ -31,7 +31,7 @@ export const RainbowTitle = () => {
                 (context) => {
                     // context.conditions has a boolean property for each condition defined above indicating if it's matched or not.
                     if (!context.conditions) return;
-                    const { isDesktop } = context.conditions;
+                    const { isDesktop, isMobile } = context.conditions;
                     timeline.to(cloudLeftRef.current, {
                         x: isDesktop ? -200 : -112,
                         y: isDesktop ? 60 : 34,
@@ -66,13 +66,14 @@ export const RainbowTitle = () => {
                         },
                         '-=15%',
                     );
+                    if (isMobile) timeline.play()
                 },
             );
         },
         { scope: rainbowRef },
     );
     return (
-        <div className="flex place-content-center max-w-screen overflow-x-clip overflow-y-visible">
+        <div className="flex place-content-center max-w-dvw overflow-x-clip overflow-y-visible">
             <div
                 className="relative inline-flex items-center justify-center"
                 onMouseEnter={() => {
@@ -87,11 +88,11 @@ export const RainbowTitle = () => {
                 <Rainbow
                     alt="beautiful rainbow stretching between two clouds"
                     ref={rainbowRef}
-                    className="absolute opacity-80 -z-20 -mt-4 lg:-mt-35 w-200 max-w-screen h-auto"
+                    className="absolute opacity-80 -z-20 -mt-4 lg:-mt-35 w-200 max-w-dvw h-auto"
                 />
 
                 <Link href="/">
-                    <h1 className={`${alegreya.className} text-7xl text-center text-purpleDark z-10`}>
+                    <h1 className={`${alegreya.className} text-4xl lg:text-7xl text-center text-purpleDark z-10`}>
                         Dragon Sanctuary
                     </h1>
                 </Link>
