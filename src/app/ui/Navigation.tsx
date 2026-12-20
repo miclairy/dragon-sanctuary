@@ -42,7 +42,7 @@ export const Navigation = () => {
                         href={href}
                         style={{ backgroundImage: `url(/cloud.svg)` }}
                         className={clsx(
-                            'p-5 lg:p-8 bg-no-repeat bg-contain bg-center rounded-t-lg text-xl text-pinkDark hover:text-purple  opacity-95',
+                            'p-5 lg:p-12 bg-no-repeat bg-contain bg-center rounded-t-lg text-xl lg:text-2xl text-pinkDark hover:text-purple  opacity-95',
                         )}
                     >
                         {title}
