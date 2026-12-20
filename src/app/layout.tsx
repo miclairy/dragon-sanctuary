@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import '@/app/ui/globals.css';
 import { joseFinSans } from '@/app/ui/fonts';
 import { Navigation } from '@/app/ui/Navigation';
-import { Footer } from '@/app/ui/Footer';
 import { RainbowTitle } from '@/app/ui/RainbowTitle';
 
 export const metadata: Metadata = {
@@ -29,7 +28,6 @@ export default function RootLayout({
                     </div>
                 </header>
                 <main>{children}</main>
-                <Footer />
             </body>
         </html>
     );

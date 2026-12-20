@@ -49,7 +49,7 @@ export const CreateDragonForm = ({ setImageUrl }: Props) => {
     return (
         <div
             style={{ backgroundImage: `url(/${backgroundImage}.svg)` }}
-            className="flex m-1 bg-contain bg-no-repeat bg-center rounded-xl border-dashed border-blue border-2 "
+            className="flex m-1 bg-contain bg-no-repeat bg-center rounded-xl border-dashed border-blue border-2"
         >
             <FormProvider {...formMethods}>
                 <form

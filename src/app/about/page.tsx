@@ -1,22 +1,20 @@
 import { alegreya } from '@/app/ui/fonts';
+import { Credits } from '../ui/Credits';
 
 export default function About() {
     return (
-        <div className="lg:mx-20 bg-purpleLight p-2 rounded-lg mb-10">
-            <div className="mt-4 max-w-3xl h-3xl mx-auto rounded-xl border-dashed border-blue border-2 ">
+        <div className="bg-purpleLight p-2 rounded-xl h-dvh sm:w-dvw lg:max-w-3xl mx-auto flex">
+            <div className="m-1 rounded-xl border-dashed border-blue border-2 flex flex-col flex-1">
                 <h2 className={`${alegreya.className} text-3xl pb-2 text-purple m-2`}> Queen of the Dragons? </h2>
 
                 <p className="text-lg m-2">
-                    Let me introduce myself, Claire Barnaby. Unfortunately I am not the queen of anything just a common
-                    software engineer. Officially in my career I develop web apps that scale and add value. This one is
-                    built with react and the new, as of 2024, nextjs app router. But really I facilitate human computer
-                    interaction by building software to make our life easier and more fun. Which really means I use my 5
-                    years of experience to collaborate with product and design to solve problems.
+                    I got you excited there but I am ashamed to say I am not a queen of anything. I'm just a common
+                    software developer messing around with my personal website.
                 </p>
 
-                <div className="m-4">
-                    <h3 className="my-2"> Follow me around the web: </h3>
-                    <ul className=" mx-4 text-pinkDark font-semibold underline list-disc">
+                <div className="m-2">
+                    <h3 className="my-2"> Evidence that a real person made this site: </h3>
+                    <ul className="ml-5 text-pinkDark font-semibold underline list-disc">
                         <li>
                             <a href="https://github.com/miclairy"> Github </a>
                         </li>
@@ -26,12 +24,10 @@ export default function About() {
                         </li>
                     </ul>
                 </div>
-                <div className="m-2 italic">
-                    <p>
-                        PS: Contrary to popular belief I made the backdrop and dragon svgs on the home page and wrote
-                        the copy
-                        without the help of a certain AI ☺️
-                    </p>
+                <p className="m-2">Credits:</p>
+
+                <div className="ml-4 mr-2 italic">
+                    <Credits />
                 </div>
             </div>
         </div>
