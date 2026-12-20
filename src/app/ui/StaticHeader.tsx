@@ -24,7 +24,7 @@ export const StaticHeader = () => {
               {/* Rainbow */}
                 <Rainbow
                     alt="beautiful rainbow stretching between two clouds"
-                  className="absolute opacity-80 -mt-4 -z-10 w-125 max-w-screen h-auto"
+                  className="absolute opacity-80 -mt-4 -z-20 w-125 max-w-screen h-auto"
                 />
 
               {/* Title */}

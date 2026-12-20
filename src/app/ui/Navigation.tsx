@@ -17,11 +17,6 @@ const NavLinks: NavLink[] = [
         title: 'Discover',
     },
     {
-        key: 'sanctuary',
-        href: '/sanctuary',
-        title: 'Sanctuary',
-    },
-    {
         key: 'about',
         href: '/about',
         title: 'About',
