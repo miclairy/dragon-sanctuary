@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { testDragon } from './global.setup';
-import { endMessages } from '@/app/create/ui/Loading';
+import { endMessages } from '@/app/(main)/create/ui/Loading';
 
 test('happy flow generate dragon', async ({ page }) => {
     await page.goto('/create');

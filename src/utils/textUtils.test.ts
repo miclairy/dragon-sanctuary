@@ -1,5 +1,5 @@
-import { TERRAIN } from '@/app/create/creationSteps';
-import { dragon } from '@/app/dragon/__stubs__/dragon';
+import { TERRAIN } from '@/app/(main)/create/creationSteps';
+import { dragon } from '@/app/(main)/dragon/__stubs__/dragon';
 import { dragonBio } from '@/utils/textUtils';
 
 describe('dragonBio', () => {

@@ -1,4 +1,4 @@
-import { Breeds, LEGS } from '@/app/create/creationSteps';
+import { Breeds, LEGS } from '@/app/(main)/create/creationSteps';
 import { Dragon } from '@/generated/prisma/client';
 
 export const capitalize = (value: string) => `${value[0].toUpperCase()}${value.slice(1)}`;

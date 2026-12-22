@@ -1,20 +1,29 @@
+
 'use client';
 
 import Link, { LinkProps } from 'next/link';
 import clsx from 'clsx';
 import { usePathname } from 'next/navigation';
-import Image from 'next/image';
-
+import Sun from '@/assets/sun.svg';
 interface NavLink extends LinkProps {
     key: string;
     title: string;
 }
 
+interface NavigationProps {
+    smallHeader?: boolean;
+}
+
 const NavLinks: NavLink[] = [
     {
         key: 'create',
-        href: '/create',
-        title: 'Create',
+        href: '/',
+        title: 'Discover',
+    },
+    {
+        key: 'sanctuary',
+        href: '/sanctuary',
+        title: 'Sanctuary',
     },
     {
         key: 'about',
@@ -28,21 +37,39 @@ const NavLinks: NavLink[] = [
     },
 ];
 
-export const Navigation = () => {
+const cloudStyles = [
+    '-translate-y-2 before:rotate-[-3deg]',
+    'translate-y-3 before:rotate-[2deg]',
+    '-translate-y-4 before:rotate-[4deg]',
+    'sm:translate-y-5 -translate-y-7 ml-24 sm:ml-0 before:rotate-[-2deg]',
+];
+
+export const Navigation = ({ smallHeader = false }: NavigationProps) => {
     const pathName = usePathname();
+
     return (
-        <nav className="pt-8 pb-4 flex  items-center place-content-center">
-            {NavLinks.map(({ key, href, title }) => (
-                <div key={key}>
+        <nav className="pt-8 pb-4 flex items-center place-content-center flex-wrap">
+            {NavLinks.map(({ key, href, title }, index) => (
+                <div key={key} className="my-4">
                     {pathName === href && (
-                        <Image className="absolute -my-6" src="sun.svg" width={60} height={60} alt="sun" />
+                        <Sun
+                            className={clsx(
+                                'absolute',
+                                smallHeader
+                                    ? `lg:w-15 w-10 md:w-12 lg:-mt-12 -mt-16`
+                                    : 'w-15 -mt-16 md:-mt-14 md:w-17 lg:-mt-12 lg:w-20',
+                            )}
+                            alt="sun"
+                        />
                     )}
                     <Link
-                        key={key}
                         href={href}
                         style={{ backgroundImage: `url(/cloud.svg)` }}
                         className={clsx(
-                            'p-5 lg:p-8 bg-no-repeat bg-contain bg-center rounded-t-lg text-xl text-pinkDark hover:text-purple  opacity-95',
+                            'relative flex justify-center bg-no-repeat bg-contain bg-center rounded-t-lg text-pinkDark hover:text-purple opacity-95',
+                            smallHeader
+                                ? `p-3 lg:p-8 text-xl `
+                                : `p-6 md:p-8 lg:p-12 text-xl lg:text-2xl ${cloudStyles[index]}`
                         )}
                     >
                         {title}
