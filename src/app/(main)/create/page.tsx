@@ -19,7 +19,10 @@ export default function Create() {
     }, []);
 
     return (
-        <div className="bg-purpleLight p-2 rounded-xl h-dvh sm:w-dvw lg:max-w-3xl mx-auto flex" ref={containerRef}>
+        <div
+            className="bg-purpleLight p-2 rounded-xl h-dvh lg:h-200 sm:w-dvw lg:max-w-3xl mx-auto flex"
+            ref={containerRef}
+        >
             {!svg ? <CreateDragonForm setImageUrl={setSvg} /> : <GeneratedResult svg={svg} />}
         </div>
     );

@@ -4,7 +4,7 @@ import { Credits } from '../../ui/Credits';
 
 export default function About() {
     return (
-        <div className="bg-purpleLight p-2 rounded-xl h-dvh sm:w-dvw lg:max-w-3xl mx-auto flex">
+        <div className="bg-purpleLight p-2 rounded-xl h-dvh lg:h-200 sm:w-dvw lg:max-w-3xl mx-auto flex">
             <div className="m-1 rounded-xl border-dashed border-blue border-2 flex flex-col flex-1">
                 <h2 className={`${alegreya.className} text-3xl pb-2 text-purple m-2`}> Queen of the Dragons? </h2>
 

@@ -41,7 +41,7 @@ export const Step = ({ creationSteps, stepNumber, setStep }: Props) => {
 
     return (
         <>
-            <div className="p-2 flex flex-col overflow-y-scroll flex-1">
+            <div className="p-2 flex flex-col overflow-y-auto flex-1">
                 <Question
                     key={stepNumber}
                     creationSteps={creationSteps}
