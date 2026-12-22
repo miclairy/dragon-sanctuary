@@ -42,7 +42,7 @@ const cloudStyles = [
     '-translate-y-2 before:rotate-[-3deg]',
     'translate-y-3 before:rotate-[2deg]',
     '-translate-y-4 before:rotate-[4deg]',
-    '-translate-y-10 translate-x-24 sm:translate-0 before:rotate-[-2deg]',
+    'sm:translate-y-5 -translate-y-7 ml-24 sm:ml-0 before:rotate-[-2deg]',
 ];
 
 export const Navigation = ({ smallHeader = false }: NavigationProps) => {

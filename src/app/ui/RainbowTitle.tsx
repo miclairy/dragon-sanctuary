@@ -88,16 +88,16 @@ export const RainbowTitle = () => {
                 <Cloud
                     ref={cloudLeftRef}
                     alt="fluffy cloud"
-                    className="-z-10 lg:z-0 absolute opacity-75 w-50 lg:w-60 lg:mr-80 mr-20 -rotate-6"
+                    className="-z-10 lg:z-0 absolute opacity-75 w-50  lg:w-60 md:mr-120 sm:mr-80 mr-20 -rotate-6"
                 />
                 <Rainbow
                     alt="beautiful rainbow stretching between two clouds"
                     ref={rainbowRef}
-                    className="absolute opacity-80 -z-20 -mt-4 lg:-mt-35 w-200 max-w-dvw h-auto"
+                    className="absolute opacity-80 -z-20 -mt-4 sm:-mt-35 md:w-200 lg:w-250 sm:w-150 w-100 h-auto"
                 />
 
                 <Link href="/scantuary">
-                    <h1 className={`${alegreya.className} text-5xl lg:text-7xl text-center text-purpleDark z-10`}>
+                    <h1 className={`${alegreya.className} text-5xl md:text-7xl text-center text-purpleDark z-10`}>
                         Dragon Sanctuary
                     </h1>
                 </Link>
@@ -105,7 +105,7 @@ export const RainbowTitle = () => {
                 <Cloud
                     ref={cloudRightRef}
                     alt="fluffy cloud"
-                    className="-z-10 lg:z-0 w-50 absolute opacity-75 lg:w-60 lg:ml-80 ml-16 rotate-6"
+                    className="-z-10 lg:z-0 w-50 lg:w-60 absolute opacity-75 md:ml-120 sm:ml-80 ml-16 rotate-6"
                 />
             </div>
         </div>
