@@ -17,7 +17,7 @@ interface NavigationProps {
 const NavLinks: NavLink[] = [
     {
         key: 'create',
-        href: '/',
+        href: '/create',
         title: 'Discover',
     },
     {
