@@ -13,7 +13,7 @@ export const StaticHeader = () => {
                     alt="fluffy cloud"
                   className="
                         -z-10 lg:z-0
-                        absolute w-50
+                        absolute w-35 sm:w-50
                         sm:mr-60 mr-30
                         -translate-x-28 translate-y-8.5
                         -rotate-14
@@ -24,7 +24,7 @@ export const StaticHeader = () => {
               {/* Rainbow */}
                 <Rainbow
                     alt="beautiful rainbow stretching between two clouds"
-                  className="absolute opacity-80 -mt-4 -z-20 w-125 max-w-screen h-auto"
+                  className="absolute opacity-80 -mt-15 sm:-mt-4 -z-20 w-100 sm:w-125 max-w-screen h-auto"
                 />
 
               {/* Title */}
@@ -39,8 +39,8 @@ export const StaticHeader = () => {
                     alt="fluffy cloud"
                   className="
                         -z-10 lg:z-0
-                        w-50 absolute
-                        sm:ml-60 ml-16
+                        w-35 sm:w-50 absolute
+                        sm:ml-60 ml-25
                         translate-x-28 translate-y-8.5
                         rotate-14
                         opacity-100

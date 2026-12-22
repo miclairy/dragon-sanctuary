@@ -4,8 +4,7 @@
 import Link, { LinkProps } from 'next/link';
 import clsx from 'clsx';
 import { usePathname } from 'next/navigation';
-import Image from 'next/image';
-
+import Sun from '@/assets/sun.svg';
 interface NavLink extends LinkProps {
     key: string;
     title: string;
@@ -18,7 +17,7 @@ interface NavigationProps {
 const NavLinks: NavLink[] = [
     {
         key: 'create',
-        href: '/create',
+        href: '/',
         title: 'Discover',
     },
     {
@@ -53,7 +52,15 @@ export const Navigation = ({ smallHeader = false }: NavigationProps) => {
             {NavLinks.map(({ key, href, title }, index) => (
                 <div key={key} className="my-4">
                     {pathName === href && (
-                        <Image className="absolute " src="sun.svg" width={60} height={60} alt="sun" />
+                        <Sun
+                            className={clsx(
+                                'absolute',
+                                smallHeader
+                                    ? `lg:w-15 w-10 md:w-12 lg:-mt-12 -mt-16`
+                                    : 'w-15 -mt-16 md:-mt-14 md:w-17 lg:-mt-12 lg:w-20',
+                            )}
+                            alt="sun"
+                        />
                     )}
                     <Link
                         href={href}
@@ -61,8 +68,8 @@ export const Navigation = ({ smallHeader = false }: NavigationProps) => {
                         className={clsx(
                             'relative flex justify-center bg-no-repeat bg-contain bg-center rounded-t-lg text-pinkDark hover:text-purple opacity-95',
                             smallHeader
-                                ? `p-5 lg:p-8 text-xl `
-                                : `p-6 lg:p-12 text-xl lg:text-2xl ${cloudStyles[index]}`
+                                ? `p-3 lg:p-8 text-xl `
+                                : `p-6 md:p-8 lg:p-12 text-xl lg:text-2xl ${cloudStyles[index]}`
                         )}
                     >
                         {title}
